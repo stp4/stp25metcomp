@@ -1,7 +1,7 @@
 stp25metcomp
 ================
 Wolfgang Peter
-2024-05-11
+2025-03-26
 
 Die generische Funktion MetComp() kann sowohl Kappa als auch Tukey-means
 berechnen. Kappa kann aber auch über die xtab() berechnet werden. Wobei
